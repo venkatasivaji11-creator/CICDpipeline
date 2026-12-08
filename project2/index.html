@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e8">
+  <meta name="description" content="Explore homemade Andhra pickles and food from Neelima Pickles, serving Bapatla, Andhra Pradesh.">
+  <title>Neelima Pickles | Authentic Andhra Homemade Taste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Serif+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="pin">●</span> <span data-i18n="serviceNotice">Fresh from our kitchen, serving Bapatla only</span><span class="announcement-telugu">బాపట్లలో మాత్రమే</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Neelima Pickles home">
+      <span class="brand-mark" aria-hidden="true"><span>N</span></span>
+      <span class="brand-copy"><strong>Neelima Pickles</strong><small>నీలిమ పికిల్స్</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Home</a><a href="#shop" data-i18n="navShop">Our Menu</a><a href="#story" data-i18n="navStory">Our Story</a><a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageToggle" aria-label="Switch language">తెలుగు</button>
+      <button class="cart-button" id="cartOpen"><span aria-hidden="true">♧</span><span data-i18n="cart">Cart</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">From our home to yours</span></div>
+        <h1 data-i18n="heroTitle">Authentic Andhra<br><em>Homemade Taste</em></h1>
+        <p data-i18n="heroDescription">Bringing traditional homemade pickles and delicious food from our kitchen to your home.</p>
+        <div class="hero-actions"><a class="button button-red" href="#shop" data-i18n="shopNow">Shop now <span>↗</span></a><a class="text-link" href="#shop" data-i18n="exploreMenu">Explore our menu <span>→</span></a></div>
+        <div class="service-pill"><span>✦</span><span data-i18n="serving">Proudly serving Bapatla only</span></div>
+        <div class="hero-note"><span class="note-stars">★★★★★</span><span data-i18n="madeWithLove">Small batches, made with love</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div><div class="hero-wash"></div>
+        <div class="hero-sticker"><span>ఇంటి రుచి</span><b>Made with<br>love, always</b><i>✳</i></div>
+        <div class="hero-caption"><span class="caption-dot"></span><span data-i18n="heroCaption">A little taste of home</span></div>
+        <div class="hero-ornament" aria-hidden="true">✳</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our promise">
+      <div><span class="trust-icon">⌂</span><span data-i18n="trust1">Homemade in small batches</span></div>
+      <div><span class="trust-icon">❧</span><span data-i18n="trust2">Traditional Andhra recipes</span></div>
+      <div><span class="trust-icon">♡</span><span data-i18n="trust3">Made with care, always</span></div>
+    </section>
+
+    <section class="combo-section" id="featured">
+      <div class="combo-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="featured">A little bit of everything</span></div>
+        <h2 data-i18n="comboTitle">Six jars.<br><em>So much joy.</em></h2>
+        <p data-i18n="comboDescription">Bring home a medley of six homemade pickle favourites. Thoughtfully packed for sharing, gifting, or keeping all to yourself.</p>
+        <div class="combo-includes" id="comboContents"></div>
+        <div class="combo-buy">
+          <div class="combo-price"><strong id="comboPrice">₹1,000</strong><span data-i18n="comboWeight">6 jars · 1 kg total</span><small id="comboDelivery">₹20 delivery within Bapatla</small></div>
+          <button class="button button-green" id="comboAdd" data-i18n="addCombo">Add the combo <span>＋</span></button>
+        </div>
+        <small class="availability-note" id="comboAvailability"></small>
+      </div>
+      <div class="combo-art" aria-label="Illustration of the Neelima Pickles six pickle jar combo">
+        <div class="combo-backdrop"></div><div class="combo-sun"></div><div class="combo-tag">నీలిమ పికిల్స్<span>HOMEMADE WITH LOVE</span></div>
+        <div class="jar-grid" id="comboJars"></div><div class="combo-art-caption"><span>✳</span> ANDHRA PICKLE COLLECTION <span>✳</span></div>
+        <div class="combo-weight-stamp">NET WT.<br><b>1 kg</b></div>
+      </div>
+    </section>
+    <section class="owner-featured-section" id="ownerFeatured" hidden>
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="ownerPicks">From our kitchen</span></div><h2 data-i18n="ownerFeaturedHeading">A few more <em>favourites.</em></h2></div></div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="fromKitchen">A little love in every bite</span></div><h2 data-i18n="shopHeading">Made in our kitchen,<br><em>shared with you.</em></h2></div>
+        <p data-i18n="shopSubheading">From fiery pickles to comforting meals, find something that tastes like home.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category-tab active" data-category="all" data-i18n="allItems">Everything</button>
+          <button class="category-tab" data-category="vegetarian" data-i18n="vegPickles">Veg pickles</button>
+          <button class="category-tab" data-category="non_vegetarian" data-i18n="nonVegPickles">Non-veg pickles</button>
+          <button class="category-tab" data-category="homemade_food" data-i18n="homemadeFood">Homemade food</button>
+        </div>
+        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="productSearch" type="search" placeholder="Find your favourite…" aria-label="Search products"></div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-products" id="emptyProducts" hidden><span>✳</span><p data-i18n="noProducts">No products match just now. Try another search.</p></div>
+      <div class="shop-footnote" data-i18n="availabilityHint">Prices and availability are confirmed by Sivaji before your order is accepted.</div>
+      <div class="bestseller-wrap" id="bestsellerWrap" hidden><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="bestSellers">Popular favourites</span></div><div class="bestseller-items" id="bestsellerItems"></div></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"><div class="story-photo"></div><div class="story-seal"><span>నీలిమ</span><b>Made<br>with care</b><span>✳</span></div></div>
+      <div class="story-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="ourStory">Our story</span></div><h2 data-i18n="storyHeading">Some flavours<br>feel like <em>family.</em></h2>
+        <p data-i18n="storyP1">At Neelima Pickles, we believe the best food begins with familiar recipes, good ingredients, and the time to make things with care.</p>
+        <p data-i18n="storyP2">From Bapatla, Sivaji brings a little of that homemade warmth to your table. Every batch is inspired by the Andhra kitchens we grew up around.</p>
+        <a class="text-link" href="#contact" data-i18n="sayHello">Come say hello <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="closing-banner"><div class="closing-spark">✳</div><p data-i18n="closingQuote">The kind of food that makes you<br>reach for <em>one more bite.</em></p><a class="button button-cream" href="#shop" data-i18n="findFavourite">Find your favourite <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-mark"><span>N</span></span><span class="brand-copy"><strong>Neelima Pickles</strong><small>నీలిమ పికిల్స్</small></span></a><p data-i18n="footerTagline">Authentic Homemade Taste,<br>Made with Love.</p><span class="footer-serving">✦ <span data-i18n="serving">Proudly serving Bapatla only</span></span></div>
+      <div class="footer-links"><h3 data-i18n="quickLinks">Explore</h3><a href="#home" data-i18n="navHome">Home</a><a href="#shop" data-i18n="navShop">Our Menu</a><a href="#story" data-i18n="navStory">Our Story</a></div>
+      <div class="footer-links"><h3 data-i18n="getInTouch">Get in touch</h3><a id="footerPhone" href="tel:9949012771">99490 12771</a><span>Bapatla, Andhra Pradesh</span><a id="footerWhatsapp" href="https://wa.me/919949012771" target="_blank" rel="noopener" data-i18n="chatWhatsApp">Chat on WhatsApp ↗</a><div id="footerSocials"></div></div>
+      <div class="footer-links footer-legal"><h3 data-i18n="goodToKnow">The details</h3><button id="privacyOpen" class="admin-link" data-i18n="privacyLink">Privacy</button><button id="termsOpen" class="admin-link" data-i18n="termsLink">Terms</button><button id="adminOpen" class="admin-link" data-i18n="ownerLogin">Owner login</button></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Neelima Pickles · <span data-i18n="footerRights">Made with care in Bapatla</span></span><span data-i18n="ownerConfirm">Orders are subject to owner confirmation.</span></div>
+  </footer>
+
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow-small" data-i18n="yourOrder">YOUR ORDER</span><h2 data-i18n="cart">Your cart</h2></div><button class="icon-button" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♡</span><p data-i18n="cartEmpty">Your basket is waiting for something delicious.</p><button class="text-link" id="continueShopping" data-i18n="keepBrowsing">Keep browsing →</button></div>
+    <form class="checkout-form" id="checkoutForm" hidden>
+      <h3 data-i18n="deliveryDetails">A few details for Sivaji</h3>
+      <label><span data-i18n="yourName">Your name</span><input name="name" required maxlength="80" autocomplete="name"></label>
+      <label><span data-i18n="mobileNumber">Mobile number</span><input name="phone" required inputmode="tel" maxlength="15" pattern="[0-9+() -]{7,15}" autocomplete="tel"></label>
+      <label class="fulfilment-label"><span data-i18n="howReceive">How would you like your order?</span><select name="fulfilment" id="fulfilment"><option value="delivery" data-i18n="homeDelivery">Home delivery</option><option value="pickup" data-i18n="pickup">Customer pickup</option></select></label>
+      <div id="addressFields"><label><span data-i18n="cityTown">City / town</span><input name="city" value="Bapatla" required maxlength="80"></label><label><span data-i18n="locality">Locality in Bapatla</span><input name="locality" maxlength="100" placeholder="e.g. Suryalanka Road"></label><label><span data-i18n="fullAddress">Complete delivery address</span><textarea name="address" rows="2" maxlength="300"></textarea></label><small class="address-hint" id="serviceEstimate">Delivery is available in Bapatla only. Estimated time: about 5 hours, subject to confirmation.</small></div>
+      <p class="outside-area" id="outsideArea" hidden data-i18n="outsideArea">We currently deliver in Bapatla only. Please choose pickup or contact us.</p>
+      <div class="order-totals"><div><span data-i18n="subtotal">Subtotal</span><span id="cartSubtotal">₹0</span></div><div><span data-i18n="deliveryCharge">Delivery</span><span id="cartDelivery">₹0</span></div><div class="grand-total"><strong data-i18n="total">Total</strong><strong id="cartTotal">₹0</strong></div></div>
+      <button class="button button-green order-button" type="submit" id="whatsappOrder"><span data-i18n="orderWhatsApp">Order on WhatsApp</span> <span>↗</span></button>
+      <small class="confirm-note" data-i18n="confirmNotice">Opening WhatsApp does not confirm your order. Sivaji will confirm availability and your order directly.</small>
+      <p class="form-error" id="checkoutError" role="alert"></p>
+    </form>
+  </aside>
+
+  <dialog class="detail-dialog" id="detailDialog"><button class="dialog-close" data-close-dialog aria-label="Close">×</button><div id="detailContent"></div></dialog>
+  <dialog class="detail-dialog" id="legalDialog"><button class="dialog-close" data-close-legal aria-label="Close">×</button><div id="legalContent"></div></dialog>
+  <dialog class="admin-dialog" id="adminDialog"><button class="dialog-close" data-close-admin aria-label="Close">×</button><div id="adminContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
